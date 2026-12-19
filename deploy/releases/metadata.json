@@ -583,5 +583,10 @@
     "version": "v0.1.116",
     "summary": "Invite people to a single project with their own role, a Members page in project settings, and volume metrics for project members and API keys limited to a project.",
     "breaking": false
+  },
+  "v0.1.117": {
+    "version": "v0.1.117",
+    "summary": "Every signed in user can see the load balancer IP for DNS setup, multiline variables in the raw editor, references in variables mounted as files, and restarts that skip cron runs.",
+    "breaking": false
   }
 }
